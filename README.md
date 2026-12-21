@@ -38,7 +38,7 @@ A command-line unit converter built with Python. It converts temperature, distan
 8. Exit
 Enter Your Choice : 3
 Enter Value : 10
-10.0 Kilometer = 6.21 Miles
+10.00 Kilometers = 6.21 Miles
 ```
 
 ```
